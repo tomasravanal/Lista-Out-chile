@@ -12,7 +12,7 @@ export default async function PaginaAdmin() {
     <>
       <div className="cabecera">
         <div><h1>Administración</h1><p className="sub">Convenio de descuento Out Chile</p></div>
-        <Salir />
+        <Salir rol="admin" />
       </div>
       <Admin />
     </>

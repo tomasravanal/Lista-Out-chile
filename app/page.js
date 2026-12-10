@@ -15,7 +15,7 @@ export default async function Inicio() {
           <h1>Verificador de alumnos</h1>
           <p className="sub">Escribe el RUT que te entrega el cliente para confirmar si tiene el descuento del convenio.</p>
         </div>
-        <Salir />
+        <Salir rol={rol} />
       </div>
       <Verificador />
     </>

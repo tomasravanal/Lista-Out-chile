@@ -29,7 +29,12 @@ Entra a `/admin`, sube el Excel nuevo y listo. La lista anterior se reemplaza co
 
 **Ajuste "Rechazar alumnos con fecha vencida"** (activo por defecto): si la fecha "Activo hasta" de un alumno ya pasó, la tienda ve "Plan vencido" aunque siga en la lista. Desactívalo en `/admin` si prefieres que valga todo el que aparezca en el último Excel.
 
-Si cambias la clave de Out Chile en Vercel (y haces Redeploy), sus sesiones abiertas se cierran.
+## Sesiones y claves
+
+- La sesión de admin dura 7 días y la de Out Chile 30 días. Son independientes: puedes probar la página de Out Chile en tu mismo navegador sin perder la sesión de admin.
+- Los espacios al inicio o final de las claves se ignoran.
+- Si cambias una clave en Vercel, siempre haz **Redeploy**; las sesiones abiertas se cierran y hay que volver a entrar con la clave nueva.
+- Tras 10 claves incorrectas seguidas desde la misma conexión, el ingreso se bloquea 5 minutos.
 
 ## Desarrollo local
 
